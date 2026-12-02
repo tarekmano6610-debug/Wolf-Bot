@@ -1,2 +1,0 @@
-# Wolf-Bot
-Wolf Bot
